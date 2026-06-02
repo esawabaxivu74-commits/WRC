@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #60a5fa;
+  --color-primary-fixed: #3b82f6;
+  --color-primary-fixed-dim: #2563eb;
+  --color-on-primary: #ffffff;
+  --color-primary-container: rgba(96, 165, 250, 0.15);
+  --color-on-primary-container: #60a5fa;
+  
+  --color-secondary: #a855f7;
+  --color-secondary-container: rgba(168, 85, 247, 0.15);
+  --color-on-secondary-container: #d8b4fe;
+  
+  --color-tertiary: #4ade80;
+  --color-tertiary-container: rgba(74, 222, 128, 0.15);
+  --color-on-tertiary-container: #4ade80;
+  
+  --color-error: #f87171;
+  --color-error-container: rgba(248, 113, 113, 0.15);
+  --color-on-error-container: #fca5a5;
+  
+  --color-surface: transparent;
+  --color-surface-dim: transparent;
+  --color-surface-bright: transparent;
+  
+  --color-surface-container-lowest: rgba(255, 255, 255, 0.02);
+  --color-surface-container-low: rgba(255, 255, 255, 0.03);
+  --color-surface-container: rgba(255, 255, 255, 0.05);
+  --color-surface-container-high: rgba(255, 255, 255, 0.08);
+  --color-surface-container-highest: rgba(255, 255, 255, 0.1);
+  
+  --color-on-surface: #f8fafc;
+  --color-on-surface-variant: rgba(255, 255, 255, 0.5);
+  
+  --color-outline: rgba(255, 255, 255, 0.1);
+  --color-outline-variant: rgba(255, 255, 255, 0.05);
+  
+  --font-sans: 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at 0% 0%, #1e1b4b 0%, #020617 100%);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+  margin: 0;
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .glass-card {
+    background: linear-gradient(135deg, rgba(96, 165, 250, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "VitalFlow",
+  "description": "运动康复情感交互系统 (Sports Rehabilitation Emotional Interaction System) - A comprehensive dashboard for patient rehabilitation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
